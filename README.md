@@ -1,2 +1,2 @@
 # taleverse
-it is a collaborative strorytelling app where multiple users can collaborate and write a story.
+It is a collaborative strorytelling app where multiple users can collaborate and write a story.
